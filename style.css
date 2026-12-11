@@ -1,0 +1,37 @@
+:root{
+ color-scheme:light dark;
+ --bg:light-dark(oklch(0.995 0 0),oklch(0.17 0.012 160));
+ --ink:light-dark(oklch(0.2 0.012 160),oklch(0.96 0.005 160));
+ --mu:light-dark(oklch(0.42 0.012 160),oklch(0.78 0.01 160));
+ --ln:light-dark(oklch(0.9 0.008 160),oklch(0.3 0.012 160));
+ --tint:light-dark(oklch(0.965 0.012 155),oklch(0.22 0.016 160));
+ --g:light-dark(oklch(0.34 0.06 158),oklch(0.8 0.07 152));
+ --on:oklch(0.98 0.01 150);
+ --todo:light-dark(oklch(0.93 0.07 85),oklch(0.35 0.07 85));
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:500 16px/1.75 "Noto Sans TC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--g);text-underline-offset:3px}
+.pv{position:sticky;top:0;z-index:2;background:var(--ink);color:var(--bg);font-size:13px;line-height:1.5;padding:7px 18px;text-align:center}
+.wrap{max-width:680px;margin:0 auto;padding:40px max(20px,5vw) 64px}
+.mark{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;text-decoration:none;color:var(--ink)}
+.mark i{width:30px;height:30px;border-radius:8px;background:var(--g);display:grid;place-items:center;color:var(--on);font-style:normal;font-weight:900;font-size:15px}
+h1{font-weight:900;font-size:clamp(28px,6.4vw,40px);line-height:1.2;letter-spacing:-.01em;margin:28px 0 14px;text-wrap:balance}
+h2{font-weight:700;font-size:19px;line-height:1.4;margin:36px 0 8px;text-wrap:balance}
+p,li{text-wrap:pretty;max-width:38em}
+.lede{font-size:18px;color:var(--mu);margin:0}
+ul{padding-left:1.2em;margin:8px 0}
+li{margin:4px 0}
+.scope{border:1px solid var(--ln);border-radius:14px;margin:14px 0;overflow:hidden}
+.scope div{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;padding:14px 16px}
+.scope div+div{border-top:1px solid var(--ln)}
+.scope b{font-weight:700}
+.scope code{font:13px/1.5 ui-monospace,Consolas,monospace;color:var(--mu);word-break:break-all}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--g);color:var(--bg)}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ln)}
+.todo{background:var(--todo);border-radius:4px;padding:0 4px}
+.en{margin-top:44px;padding-top:20px;border-top:1px solid var(--ln);color:var(--mu);font-size:14px;line-height:1.65}
+.en h2{font-size:15px;margin-top:0;color:var(--ink)}
+footer{margin-top:44px;font-size:13px;color:var(--mu)}
