@@ -14,27 +14,31 @@
  <p class="lede">最後更新：2026 年 12 月 12 日</p>
 
  <h2>這個工具是什麼</h2>
- <p>「zheda-media 發文」是艾利臻企業有限公司（LOVEFU 大島樂眠，以下稱「本公司」）內部使用的發文工具，用來把創辦人哲大拍的影片上傳到他的 YouTube 頻道「慢慢來的哲大」。只有本公司授權的內部人員會登入使用，目前只有哲大本人。</p>
+ <p>「zheda-media 發文」是艾利臻企業有限公司（LOVEFU 大島樂眠，以下稱「本公司」）內部使用的發文工具，用在創辦人哲大自己的 YouTube 頻道「慢慢來的哲大」：上傳影片與字幕、讀取和回覆留言。只有本公司授權的內部人員會登入使用，目前只有哲大本人。</p>
 
  <h2>會讀取哪些資料</h2>
  <ul>
   <li>哲大授權的 YouTube 頻道基本資料：頻道名稱、頻道 ID、影片清單與觀看數。</li>
-  <li>Google 發給這個工具的授權憑證，讓它能代替哲大上傳影片。</li>
+  <li>哲大影片底下的留言：留言內容、留言者的顯示名稱與頻道 ID、留言時間。</li>
+  <li>Google 發給這個工具的授權憑證，讓它能代替哲大上傳影片與字幕、回覆留言。</li>
  </ul>
- <p>它不讀取 Gmail、聯絡人、雲端硬碟或任何其他 Google 資料，也不讀取其他使用者的資料。</p>
+ <p>它不讀取 Gmail、聯絡人、雲端硬碟或任何其他 Google 資料，除了上面說的留言，也不讀取其他使用者的資料。</p>
 
  <h2>資料怎麼用</h2>
  <ul>
-  <li>上傳哲大自己的影片。</li>
+  <li>上傳哲大自己的影片、封面與字幕。</li>
+  <li>列出還沒回覆的留言，草擬回覆。每一則都由哲大確認後才送出，不會自動或大量回覆。</li>
   <li>確認影片傳到正確的頻道。</li>
   <li>查看自己影片的觀看數，用來檢討內容。</li>
  </ul>
 
- <h2>資料存在哪、會不會分享</h2>
- <p>授權憑證與頻道資料只存在本公司內部的一台電腦。不上傳到其他伺服器，不出售，不分享給任何第三方，也不用於廣告。</p>
+ <h2>資料存在哪、會交給誰</h2>
+ <p>授權憑證只存在本公司內部的一台電腦，不會交給任何人。留言和觀看數不另外建立資料庫，只在操作時顯示，工作紀錄留在同一台電腦。</p>
+ <p>本公司使用 AI 助理服務（Anthropic 的 Claude）協助草擬留言回覆、整理成效，過程中會把留言內容、留言者的顯示名稱與觀看數交給這項服務處理。除此之外，不分享給其他第三方，不出售，也不用於廣告。</p>
 
  <h2>保留多久、怎麼刪除</h2>
- <p>停止使用時，會刪除電腦裡的授權憑證。任何時候都可以到 <a href="https://myaccount.google.com/permissions">Google 帳戶的第三方存取權設定</a> 撤銷這個工具的權限，撤銷後它就無法再存取頻道。</p>
+ <p>停止使用或撤銷授權時，會在 7 天內刪除電腦裡的授權憑證與相關資料。任何時候都可以到 <a href="https://myaccount.google.com/permissions">Google 帳戶的第三方存取權設定</a> 撤銷這個工具的權限，撤銷後它就無法再存取頻道。</p>
+ <p>如果你曾在「慢慢來的哲大」的影片底下留言，想請我們刪除工作紀錄裡的內容，寫信給我們，收到後 7 天內會處理。</p>
 
  <h2>YouTube API 服務</h2>
  <p>這個工具使用 YouTube API 服務。使用時也適用 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a> 與 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
@@ -47,7 +51,7 @@
 
  <section class="en" lang="en">
   <h2>Privacy Policy (English summary)</h2>
-  <p>zheda-media is an internal tool of AI LI JEN LTD. (LOVEFU), Taoyuan, Taiwan, used only by authorized staff (currently the founder, Zheda). It accesses only the founder's own YouTube channel data (channel name, channel ID, video list and view counts) and the OAuth credentials Google issues to it, solely to upload the owner's videos and review their performance. Data is stored only on one company computer. It is never sold, shared with third parties, or used for advertising. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">Google Account permissions</a>; stored credentials are deleted when the tool is no longer used. This tool uses YouTube API Services; see the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. This website uses no cookies and does not track visitors. Contact: levi.c@lovefu.tw.</p>
+  <p>zheda-media is an internal tool of AI LI JEN LTD. (LOVEFU), Taoyuan, Taiwan, used only by authorized staff (currently the founder, Zheda). It accesses the founder's own YouTube channel data (channel name, channel ID, video list and view counts), comments on his own videos (comment text, commenter display name and channel ID, and time), and the OAuth credentials Google issues to it. It uses them solely to upload the owner's videos, thumbnails and captions, to reply to comments, and to review performance. Every reply is confirmed by the channel owner before it is posted; there are no automatic or bulk replies. Credentials are stored only on one company computer and are never shared. No database of comments or view counts is kept; they are displayed during use and work logs stay on the same computer. We use an AI assistant service (Anthropic Claude) to help draft replies and summarize performance, so comment text, commenter display names and view counts are processed by that service. Data is not shared with any other third party, never sold, and never used for advertising. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">Google Account permissions</a>; stored credentials and related data are deleted within 7 days after access is revoked or the tool is no longer used. Viewers who commented on the channel may email us to have their comment removed from our work logs within 7 days. This tool uses YouTube API Services; see the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. This website uses no cookies and does not track visitors. Contact: levi.c@lovefu.tw.</p>
  </section>
  <footer><a href="index.html">回首頁</a>・<a href="terms.html">服務條款</a></footer>
 </main>

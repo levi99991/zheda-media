@@ -11,22 +11,24 @@
 <main class="wrap">
  <a class="mark" href="index.html"><i>哲</i>zheda-media 發文</a>
  <h1>公司內部用的影片發文小幫手</h1>
- <p class="lede">「zheda-media 發文」是艾利臻企業有限公司（LOVEFU 大島樂眠）內部使用的工具，由創辦人哲大操作。這 100 天，哲大每天幫公司多雇一位 AI 員工，拍成短片記錄下來。這個工具只做一件事：把拍好的片子上傳到哲大的 YouTube 頻道「慢慢來的哲大」。</p>
+ <p class="lede">「zheda-media 發文」是艾利臻企業有限公司（LOVEFU 大島樂眠）內部使用的工具，由創辦人哲大操作。這 100 天，哲大每天幫公司多雇一位 AI 員工，拍成短片記錄下來。這個工具只服務哲大自己的 YouTube 頻道「慢慢來的哲大」，做三件事：上傳影片、上字幕、回覆留言。</p>
 
  <h2>誰可以用</h2>
- <p>只有公司授權的內部人員，目前只有哲大本人。它不對外開放、不販售，也不會碰到別人的頻道或資料。</p>
+ <p>只有公司授權的內部人員，目前只有哲大本人。它不對外開放、不販售。除了自己影片底下的留言，不會碰到別人的頻道或資料。</p>
 
  <h2>它會用到哪些 YouTube 權限</h2>
  <div class="scope">
-  <div><b>上傳影片</b><span>把每天的短片傳到「慢慢來的哲大」頻道。</span><code>youtube.upload</code></div>
-  <div><b>讀取頻道基本資料</b><span>確認傳到的是正確的頻道，並看每支片的觀看數。</span><code>youtube.readonly</code></div>
+  <div><b>上傳影片和字幕</b><span>把每天的短片、封面和字幕檔傳到「慢慢來的哲大」頻道。</span></div>
+  <div><b>讀取和回覆留言</b><span>列出自己影片底下的留言。每一則回覆都由哲大看過、確認後才送出，不會自動回覆。</span></div>
+  <div><b>讀取頻道基本資料</b><span>確認傳到的是正確的頻道，並看每支片的觀看數。</span></div>
  </div>
+ <p>這三件事用的是同一個權限：<code>youtube.force-ssl</code>。Google 的授權畫面會寫到「編輯、永久刪除」，那是這個權限的統一說明；這個工具沒有刪除影片、留言或字幕的功能。</p>
 
  <h2>使用 YouTube API 服務</h2>
- <p>這個工具使用 YouTube API 服務上傳影片。使用時須同時遵守 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a>，資料處理也適用 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
+ <p>這個工具使用 YouTube API 服務上傳影片與字幕、讀取和回覆留言。使用時須同時遵守 <a href="https://www.youtube.com/t/terms">YouTube 服務條款</a>，資料處理也適用 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>。</p>
 
  <h2>資料放在哪</h2>
- <p>授權資料只存在公司內部的一台電腦，不上傳到其他伺服器，不賣、也不分享給任何人。完整說明在隱私權政策。</p>
+ <p>授權憑證只存在公司內部的一台電腦。草擬留言回覆、整理成效時，會用到 AI 助理服務（Anthropic 的 Claude）。資料不出售，也不用於廣告。完整說明在隱私權政策。</p>
 
  <div class="links">
   <a class="btn" href="privacy.html">隱私權政策</a>
@@ -36,7 +38,7 @@
 
  <section class="en" lang="en">
   <h2>About zheda-media</h2>
-  <p>zheda-media is an internal tool of AI LI JEN LTD. (LOVEFU), operated by its founder Zheda, used only to upload the company founder's own short videos to his YouTube channel (UC4LXk17gyBJvD1NwGB1BgYQ). It uses YouTube API Services: youtube.upload to upload videos and youtube.readonly to confirm the channel and read view counts. It is not distributed, sold, or open to outside users. By using it, users agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+  <p>zheda-media is an internal tool of AI LI JEN LTD. (LOVEFU), operated by its founder Zheda, used only on the founder's own YouTube channel (UC4LXk17gyBJvD1NwGB1BgYQ). It uses YouTube API Services with one scope, youtube.force-ssl, to upload his own videos, thumbnails and caption files, to list comments on his own videos and post replies, and to confirm the channel and read view counts. Every upload and every reply is reviewed and confirmed by the channel owner before it is sent; there are no automatic or bulk replies, and the tool has no delete function. An AI assistant service (Anthropic Claude) is used to help draft replies and summarize performance. It is not distributed, sold, or open to outside users. By using it, users agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
  </section>
  <footer>營運：艾利臻企業有限公司（AI LI JEN LTD.）・桃園市蘆竹區上竹里上竹路133號<br>聯絡：<a href="mailto:levi.c@lovefu.tw">levi.c@lovefu.tw</a>・最後更新 2026-12-12</footer>
 </main>
