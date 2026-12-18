@@ -507,8 +507,8 @@ $$("[data-play]").forEach(e=>{const n=+e.dataset.play,o=DAYS[n].out,s=e.innerHTM
  const f=four(o);e.innerHTML=`<a class="cover" href="${f[0][1]}" target="_blank" rel="noopener" aria-label="看第 ${n} 天的影片">${cover(n,"▶ YouTube "+o.len)}</a><div>${s}<p class="mut" style="margin-top:18px;font-size:16px">看影片，挑你常用的：</p><div class="four">${f.map(([a,u])=>`<a class="b" href="${u}" target="_blank" rel="noopener">${a}</a>`).join("")}</div></div>`});
 $$("[data-cap]").forEach(e=>e.innerHTML=CAPS[e.dataset.cap].map(c=>`<p>${esc(c)}</p>`).join(""));
 $$("[data-nx]").forEach(e=>{const n=+e.dataset.nx,d=DAYS[n];if(!d){e.hidden=true;return}e.href=L("day-"+n);e.innerHTML=`<i>${bot(d)}</i><span><small>下一位，第 ${n} 天</small><b>${esc(d.n).replace("AI 員工",'<span class="nb" style="display:inline;font-size:inherit">AI 員工</span>')}</b><span>${esc(d.j)}</span></span>`});
-/* 複製：IG、FB 裡面開的網頁常常不給用新的複製功能，所以留一個舊方法，再不行就幫他選好 */
-const copy=async(b,pre)=>{const t=pre.innerText.trim();let ok=false;
+/* 收起來的 details 裡，innerText 會是空的，所以要退回 textContent。複製：IG、FB 裡面開的網頁常常不給用新的複製功能，所以留一個舊方法，再不行就幫他選好 */
+const copy=async(b,pre)=>{const t=(pre.innerText.trim()||pre.textContent.trim());let ok=false;
  try{await navigator.clipboard.writeText(t);ok=true}catch{const x=document.createElement("textarea");x.value=t;x.readOnly=true;x.style.cssText="position:fixed;top:0;left:0;opacity:0;font-size:16px";document.body.append(x);x.select();x.setSelectionRange(0,t.length);try{ok=document.execCommand("copy")}catch{}x.remove()}
  if(!ok){const q=pre.closest("details");if(q)q.open=true;const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r)}
  const s=b.closest(".slip"),m=$("cpm");m.hidden=false;m.o=b;
